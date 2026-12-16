@@ -11,7 +11,7 @@ Kocpy 是为摄影师、片场数据管理员和后期工作室设计的 Mac 素
 
 你可以只拷一张卡，也可以按拍摄日管理整部片子。备份前核对实际路径，进行中逐盘看进度，结束后检查校验结果、待补副本与交接报告。
 
-[怎么开始](#怎么开始) · [普通备份](#普通备份) · [项目备份](#项目备份) · [关联已有备份](#关联已有备份) · [核对备份结果](#核对备份结果) · [失败与恢复](#失败与恢复) · [报告与归档](#报告与归档) · [更新记录](#更新记录) · [English](#english) · [日本語](#日本語)
+[怎么开始](#怎么开始) · [普通备份](#普通备份) · [项目备份](#项目备份) · [关联已有备份](#关联已有备份) · [核对备份结果](#核对备份结果) · [失败与恢复](#失败与恢复) · [报告与归档](#报告与归档) · [试用与支持](#试用与支持) · [更新记录](#更新记录) · [English](#english) · [日本語](#日本語)
 
 ![Kocpy 工作台正在备份 A 机素材，显示当前任务、收工检查、最近完成记录与底部实时进度](https://forgejo.iamfeifan.net:8443/sexyfeifan/Kocpy/raw/tag/v0.1.157/docs/screenshots/0.1.156-workbench-live.png)
 
@@ -173,7 +173,9 @@ Kocpy 是为摄影师、片场数据管理员和后期工作室设计的 Mac 素
 
 ## 试用与支持
 
-- 试用与非公开反馈请[私信作者](https://www.xiaohongshu.com/user/profile/5d24d2ca000000001103fe97)。旧站外版的 GitHub 更新入口已停止提供安装包。
+**技术支持**　[zhoufeifan@gmail.com](mailto:zhoufeifan@gmail.com) · 使用问题、故障反馈、功能建议或隐私相关咨询都可以来信。请勿附上原始素材、密码或未经授权的个人资料。
+
+- 申请试用请在[小红书私信作者](https://www.xiaohongshu.com/user/profile/5d24d2ca000000001103fe97)索取 TestFlight 邀请链接。旧站外版的 GitHub 更新入口已停止提供安装包。
 - 可复现的问题也可以在 [GitHub Issues](https://github.com/sexyfeifan/Kocpy/issues) 反馈。请附 macOS 版本、芯片类型、Kocpy 版本和构建号、复现步骤及错误提示。公开内容请隐去真实项目名、目录、客户信息与个人资料，无需上传素材。
 - 商店测试版无需注册 Kocpy 账号。任务与项目记录保存在本机，素材复制到你选择的目标。导出的报告可能包含文件名、拍摄信息及视频首帧，分享前请检查内容。
 
@@ -1101,6 +1103,8 @@ GUI 设计系统、键盘操作与全模块界面收口版本。
 
 ## English
 
+**Support**　[zhoufeifan@gmail.com](mailto:zhoufeifan@gmail.com)
+
 Kocpy helps camera crews and post-production teams copy camera cards on macOS, check each destination and hand off a shooting day.
 
 - **One card.** Choose the source and one to four destination folders. Review the final paths. A separate folder keeps each transfer distinct. Mirror layout keeps the source folder name and leaves extra files at the destination in place.
@@ -1111,6 +1115,8 @@ Kocpy helps camera crews and post-production teams copy camera cards on macOS, c
 Source code and installers are no longer distributed on GitHub. For a TestFlight invitation, please [message the author on Xiaohongshu](https://www.xiaohongshu.com/user/profile/5d24d2ca000000001103fe97).
 
 ## 日本語
+
+**お問い合わせ**　[zhoufeifan@gmail.com](mailto:zhoufeifan@gmail.com)
 
 Kocpy は撮影素材のコピー、保存先ごとの読み戻し検証、撮影日の引き継ぎを支援する macOS アプリです。
 
