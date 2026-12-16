@@ -173,7 +173,7 @@ Kocpy 是为摄影师、片场数据管理员和后期工作室设计的 Mac 素
 
 ## 试用与支持
 
-**技术支持**　[zhoufeifan@gmail.com](mailto:zhoufeifan@gmail.com) · 使用问题、故障反馈、功能建议或隐私相关咨询都可以来信。请勿附上原始素材、密码或未经授权的个人资料。
+**技术支持**　[sexyfeifan@gmail.com](mailto:sexyfeifan@gmail.com) · 使用问题、故障反馈、功能建议或隐私相关咨询都可以来信。请勿附上原始素材、密码或未经授权的个人资料。
 
 - 申请试用请在[小红书私信作者](https://www.xiaohongshu.com/user/profile/5d24d2ca000000001103fe97)索取 TestFlight 邀请链接。旧站外版的 GitHub 更新入口已停止提供安装包。
 - 可复现的问题也可以在 [GitHub Issues](https://github.com/sexyfeifan/Kocpy/issues) 反馈。请附 macOS 版本、芯片类型、Kocpy 版本和构建号、复现步骤及错误提示。公开内容请隐去真实项目名、目录、客户信息与个人资料，无需上传素材。
@@ -1103,7 +1103,7 @@ GUI 设计系统、键盘操作与全模块界面收口版本。
 
 ## English
 
-**Support**　[zhoufeifan@gmail.com](mailto:zhoufeifan@gmail.com)
+**Support**　[sexyfeifan@gmail.com](mailto:sexyfeifan@gmail.com)
 
 Kocpy helps camera crews and post-production teams copy camera cards on macOS, check each destination and hand off a shooting day.
 
@@ -1116,7 +1116,7 @@ Source code and installers are no longer distributed on GitHub. For a TestFlight
 
 ## 日本語
 
-**お問い合わせ**　[zhoufeifan@gmail.com](mailto:zhoufeifan@gmail.com)
+**お問い合わせ**　[sexyfeifan@gmail.com](mailto:sexyfeifan@gmail.com)
 
 Kocpy は撮影素材のコピー、保存先ごとの読み戻し検証、撮影日の引き継ぎを支援する macOS アプリです。
 
