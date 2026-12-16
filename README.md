@@ -17,6 +17,8 @@ Kocpy 是为摄影师、片场数据管理员和后期工作室设计的 Mac 素
 
 *工作台实拍，使用 0.1.156 和虚构项目《海岸线》演示。下文按 0.1.161 的设计说明操作，部分入口随版本和发行渠道不同。*
 
+**开发进度**　0.1.162 正在验证。下方使用指南对应 0.1.161，最新改动见[更新记录](#更新记录)。可安装的版本以 TestFlight 为准。
+
 ## 怎么开始
 
 | 你手里的素材 | 从这里开始 | 最后得到什么 |
@@ -182,6 +184,14 @@ Kocpy 是为摄影师、片场数据管理员和后期工作室设计的 Mac 素
 ## 更新记录
 
 以下记录包括开发和测试版本。历史功能及当时的验证结果只对应相应版本，不代表当前试用版已开放所有功能。
+
+### 0.1.162 · 开发验证中
+
+- 拍摄项目先回到列表，直接查看统计和目的地。可从详情继续备份，在商店候选版按次选择目录导出项目 PDF。移入「已删除」的项目记录可以恢复，磁盘文件保留。
+- 拖入同一卡内的文件时，先确认来源根，再核对相对路径与需要一并纳入的关联文件。手选范围保留原目录结构，校验结论仅适用于确认的文件。
+- 菜单栏显示运行任务，片场模式用双环区分复制与回读。备份日历增加年度数据量、活跃天数和回读比例，未完成任务单列。遇到冲突时可查看保留了什么以及下一步怎么做。
+- 调整小文件处理和同卷目标的检查顺序，减少重复启动辅助进程的开销。逐个目标落盘和独立回读的要求保持不变。同盘多个目录仍不能算作多份物理独立副本。
+- 商店候选版增加加密记录快照。换机时主动选择快照目录，预览后合并新增记录。冲突保留本机值和原快照。素材和报告文件需另存，迁入的历史副本需在新机重新授权并核对。真实双机云盘同步尚待验证。
 
 ### 0.1.161
 
@@ -1103,6 +1113,8 @@ GUI 设计系统、键盘操作与全模块界面收口版本。
 
 ## English
 
+**In development · 0.1.162** adds project record recovery, a selected-file review, live copy and readback progress, and encrypted record snapshots. Restoring history requires a separate check of the actual media. Check TestFlight for available builds.
+
 **Support**　[sexyfeifan@gmail.com](mailto:sexyfeifan@gmail.com)
 
 Kocpy helps camera crews and post-production teams copy camera cards on macOS, check each destination and hand off a shooting day.
@@ -1115,6 +1127,8 @@ Kocpy helps camera crews and post-production teams copy camera cards on macOS, c
 Source code and installers are no longer distributed on GitHub. For a TestFlight invitation, please [message the author on Xiaohongshu](https://www.xiaohongshu.com/user/profile/5d24d2ca000000001103fe97).
 
 ## 日本語
+
+**0.1.162 は検証中です。** プロジェクト記録の復元、選択ファイルの確認、コピーと読み戻しの進捗表示、記録の暗号化バックアップを追加しました。移行後は保存先を再確認してください。インストール可能なビルドは TestFlight でご確認ください。
 
 **お問い合わせ**　[sexyfeifan@gmail.com](mailto:sexyfeifan@gmail.com)
 
