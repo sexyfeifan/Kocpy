@@ -17,7 +17,7 @@ Kocpy 是为摄影师、片场数据管理员和后期工作室设计的 Mac 素
 
 *工作台实拍，使用 0.1.156 和虚构项目《海岸线》演示。下文按 0.1.161 的设计说明操作，部分入口随版本和发行渠道不同。*
 
-**开发进度**　0.1.164 正在开发验证，尚未提供安装包。0.1.162 已进入 TestFlight 内部测试。下方使用指南对应 0.1.161，最新改动见[更新记录](#更新记录)。可安装的版本以 TestFlight 为准。
+**试用进度**　0.1.164 已交付 Apple，暂未开放本版试用。0.1.162 已进入 TestFlight 内部测试。下方使用指南对应 0.1.161，最新改动见[更新记录](#更新记录)。可安装的版本以 TestFlight 为准。
 
 ## 怎么开始
 
@@ -185,7 +185,7 @@ Kocpy 是为摄影师、片场数据管理员和后期工作室设计的 Mac 素
 
 以下记录包括开发和测试版本。历史功能及当时的验证结果只对应相应版本，不代表当前试用版已开放所有功能。
 
-### 0.1.164 · 开发验证中
+### 0.1.164 · 已交付 Apple，等待开放测试
 
 普通备份默认先扫描，等你核对完再写入。只想备份一次时，可以按下面三步操作。
 
@@ -193,7 +193,7 @@ Kocpy 是为摄影师、片场数据管理员和后期工作室设计的 Mac 素
 2. **分别核对内容和副本。** 任务详情、通知与 PDF 首页分别说明回读结果、独立副本、检查范围和下一步。单目标回读通过只能说明本次纳入的内容通过比对，请保留原卡。创建项目时可以从底栏返回未满足要求的选项。
 3. **恢复或交接。** 重试前先核对将处理的目标。重新校验后，首次自动 PDF 保持原样，需要本轮结果时请另存新报告。只想分享结论时可预览并复制脱敏文字，完整 PDF 仍可能包含路径和项目资料。
 
-商店版在「设置与工具」中提供「忘记全部目录授权」。这会清除 Kocpy 保存的访问授权，保留文件和任务记录。恢复时需要重新选择原目录。这一版尚未提供安装包。
+商店版在「设置与工具」中提供「忘记全部目录授权」。这会清除 Kocpy 保存的访问授权，保留文件和任务记录。恢复时需要重新选择原目录。请等 TestFlight 显示可用版本后再试用。
 
 ### 0.1.163 · 开发验证中
 
@@ -1129,7 +1129,7 @@ GUI 设计系统、键盘操作与全模块界面收口版本。
 
 ## English
 
-**In development · 0.1.164** pauses ordinary backups for a review of the output folders, exclusions and conflict rules by default. Check the retry targets before resuming. The PDF distinguishes readback from independent copies and keeps the original snapshot separate from later checks. You can preview a redacted text summary before sharing. Full reports may contain paths. Keep the source card.
+**0.1.164 has been uploaded to Apple. Internal testing is pending.** By default, Kocpy pauses before writing so you can review the output folders, exclusions and conflict rules. Check the retry targets before resuming. The PDF distinguishes readback from independent copies and keeps the original snapshot separate from later checks. You can preview a redacted text summary before sharing. Full reports may contain paths. Keep the source card.
 
 **In development · 0.1.163** lets you compare existing copies while excluding only `.DS_Store`, review the change before saving, and restore the previous record for rechecking. Agreement between copies cannot establish original-card completeness. Task details adapt to narrow windows, and the calendar adds month navigation.
 
@@ -1148,7 +1148,7 @@ Source code and installers are no longer distributed on GitHub. For a TestFlight
 
 ## 日本語
 
-**0.1.164 は開発検証中です。** 通常バックアップでは、書き込み前に保存先、除外項目、同名ファイルの扱いを確認できます。再試行の前に対象を確認してください。読み戻しの結果と物理的に独立したコピー数を分けて表示し、初回の自動 PDF は再検証後も残します。共有用の要約文はコピー前に確認できます。詳細 PDF にはパスが含まれる場合があります。元のカードは保管してください。
+**0.1.164 は Apple にアップロード済みで、テスト開始前です。** 通常バックアップでは、書き込み前に保存先、除外項目、同名ファイルの扱いを確認できます。再試行の前に対象を確認してください。読み戻しの結果と物理的に独立したコピー数を分けて表示し、初回の自動 PDF は再検証後も残します。共有用の要約文はコピー前に確認できます。詳細 PDF にはパスが含まれる場合があります。元のカードは保管してください。
 
 **0.1.163 は開発検証中です。** 登録済みのコピー同士を `.DS_Store` だけ除外して比較できます。変更前に範囲を確認でき、以前の記録に戻して再確認することもできます。コピー同士が一致しても元カードの完全性は証明できません。狭い画面でのタスク詳細と年間カレンダーの操作も改善しました。
 
