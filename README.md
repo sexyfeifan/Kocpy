@@ -11,13 +11,13 @@ Kocpy 是为摄影师、片场数据管理员和后期工作室设计的 Mac 素
 
 你可以只拷一张卡，也可以按拍摄日管理整部片子。备份前核对实际路径，进行中逐盘看进度，结束后检查校验结果、待补副本与交接报告。
 
-[怎么开始](#怎么开始) · [普通备份](#普通备份) · [项目备份](#项目备份) · [关联已有备份](#关联已有备份) · [核对备份结果](#核对备份结果) · [失败与恢复](#失败与恢复) · [报告与归档](#报告与归档) · [试用与支持](#试用与支持) · [更新记录](#更新记录) · [English](#english) · [日本語](#日本語)
+[怎么开始](#怎么开始) · [普通备份](#普通备份) · [项目备份](#项目备份) · [关联已有备份](#关联已有备份) · [核对备份结果](#核对备份结果) · [失败与恢复](#失败与恢复) · [报告与归档](#报告与归档) · [试用与支持](#试用与支持) · [隐私政策](#kocpy-隐私政策) · [更新记录](#更新记录) · [English](#english) · [日本語](#日本語)
 
 ![Kocpy 工作台正在备份 A 机素材，显示当前任务、收工检查、最近完成记录与底部实时进度](https://forgejo.iamfeifan.net:8443/sexyfeifan/Kocpy/raw/tag/v0.1.157/docs/screenshots/0.1.156-workbench-live.png)
 
 *工作台实拍，使用 0.1.156 和虚构项目《海岸线》演示。下文按 0.1.161 的设计说明操作，部分入口随版本和发行渠道不同。*
 
-**试用进度**　0.1.164 已进入 TestFlight 内部测试。下方使用指南对应 0.1.161，最新改动见[更新记录](#更新记录)。可安装的版本以 TestFlight 为准。
+**试用进度**　0.1.164 已开放 TestFlight 外部测试，尚未在 Mac App Store 正式发布。下方使用指南对应 0.1.161，最新改动见[更新记录](#更新记录)。可安装的版本以 TestFlight 为准。
 
 ## 怎么开始
 
@@ -181,11 +181,43 @@ Kocpy 是为摄影师、片场数据管理员和后期工作室设计的 Mac 素
 - 可复现的问题也可以在 [GitHub Issues](https://github.com/sexyfeifan/Kocpy/issues) 反馈。请附 macOS 版本、芯片类型、Kocpy 版本和构建号、复现步骤及错误提示。公开内容请隐去真实项目名、目录、客户信息与个人资料，无需上传素材。
 - 商店测试版无需注册 Kocpy 账号。任务与项目记录保存在本机，素材复制到你选择的目标。导出的报告可能包含文件名、拍摄信息及视频首帧，分享前请检查内容。
 
+## Kocpy 隐私政策
+
+适用于 Kocpy 的 macOS 商店版和 TestFlight 测试版。开发者为 FEIFAN ZHOU，自 2026 年 12 月 19 日起生效。
+
+**数据收集与追踪**
+
+使用 Kocpy 无需注册账户。开发者及集成到 App 中的第三方不会通过 Kocpy 收集你的个人数据、素材或使用记录，也不会跨 App 或网站追踪你。Kocpy 不向广告商或数据经纪商提供你的信息。
+
+**本机处理和目录授权**
+
+Kocpy 在 Mac 上读取可见的存储卷信息以及你选择的文件和文件夹，用于扫描、复制、回读校验、恢复与生成报告。处理的信息可能包括文件名、路径、大小、时间、内容、媒体信息和校验值。预览和手动导出报告时可能读取视频画面。
+
+项目、设备、操作人、任务进度、签署和交接说明、错误日志及恢复记录可保存在本机。系统通知可能显示任务名和进度，你可以在 macOS 的通知设置中调整。
+
+为方便重新打开项目或恢复任务，Kocpy 会在本机加密保存所选目录的访问授权。可在「设置与工具」的「本机目录授权」中选择「忘记全部目录授权」。该操作会保留文件和任务，无法收回系统已授予的临时访问。后续访问时可能需要重新选择目录。目录授权加密不代表素材和报告也已加密。
+
+**你选择的备份、报告和同步位置**
+
+备份副本、报告和转存恢复信息可能写入你指定的存储位置。PDF 可能包含文件名、路径、卷信息、人员姓名和校验结果。手动导出时可选择附上视频首帧。分享前请先检查内容。
+
+主动保存的加密记录快照可包含项目、路径、任务和操作人信息，不包含素材文件或本机目录授权。请妥善保管口令。如果你选择 NAS、共享目录或云同步文件夹，相关服务和获授权的人员可能访问这些文件。请检查对应服务的共享权限、保留设置和隐私政策。
+
+**保存和删除**
+
+本机记录可持续保存，直到你清理相应数据。可在应用内清理通知、删除允许删除的任务记录或撤回已有备份关联。删除任务记录不会删除磁盘上的素材、副本及已生成的报告。撤回关联会保留操作历史。缓存、日志和恢复副本也可能继续保留。请分别管理你导出的文件、快照及其他存储位置的副本。
+
+**联系与隐私请求**
+
+如需技术支持，或希望查阅、更正、提前删除你主动提交的支持信息，请联系 [sexyfeifan@gmail.com](mailto:sexyfeifan@gmail.com)。你主动发送的支持邮件及附件仅用于排查和解决你反馈的问题，将在问题解决后 90 天内删除。请先隐去个人信息、客户名称及完整路径，不要发送原始素材、密码、授权凭据或无关资料。
+
+使用 App Store、TestFlight、邮件服务或公开反馈平台时，相关平台依据各自的隐私政策处理信息。请勿在公开问题中提交隐私请求或敏感信息。后续政策变更会在本节更新并注明日期。
+
 ## 更新记录
 
 以下记录包括开发和测试版本。历史功能及当时的验证结果只对应相应版本，不代表当前试用版已开放所有功能。
 
-### 0.1.164 · TestFlight 内部测试
+### 0.1.164 · TestFlight 外部测试
 
 普通备份默认先扫描，等你核对完再写入。只想备份一次时，可以按下面三步操作。
 
@@ -193,7 +225,7 @@ Kocpy 是为摄影师、片场数据管理员和后期工作室设计的 Mac 素
 2. **分别核对内容和副本。** 任务详情、通知与 PDF 首页分别说明回读结果、独立副本、检查范围和下一步。单目标回读通过只能说明本次纳入的内容通过比对，请保留原卡。创建项目时可以从底栏返回未满足要求的选项。
 3. **恢复或交接。** 重试前先核对将处理的目标。重新校验后，首次自动 PDF 保持原样，需要本轮结果时请另存新报告。只想分享结论时可预览并复制脱敏文字，完整 PDF 仍可能包含路径和项目资料。
 
-商店版在「设置与工具」中提供「忘记全部目录授权」。这会清除 Kocpy 保存的访问授权，保留文件和任务记录。恢复时需要重新选择原目录。本版仅供内测，请使用可弃用的测试素材，并保留原卡。
+商店版在「设置与工具」中提供「忘记全部目录授权」。这会清除 Kocpy 保存的访问授权，保留文件和任务记录。恢复时需要重新选择原目录。本版仅供测试，请使用可弃用的测试素材，并保留原卡。
 
 ### 0.1.163 · 开发验证中
 
@@ -1129,7 +1161,7 @@ GUI 设计系统、键盘操作与全模块界面收口版本。
 
 ## English
 
-**0.1.164 is in internal testing on TestFlight.** By default, Kocpy pauses before writing so you can review the output folders, exclusions and conflict rules. Check the retry targets before resuming. The PDF distinguishes readback from independent copies and keeps the original snapshot separate from later checks. You can preview a redacted text summary before sharing. Full reports may contain paths. Keep the source card.
+**0.1.164 is available to external testers on TestFlight.** By default, Kocpy pauses before writing so you can review the output folders, exclusions and conflict rules. Check the retry targets before resuming. The PDF distinguishes readback from independent copies and keeps the original snapshot separate from later checks. You can preview a redacted text summary before sharing. Full reports may contain paths. Keep the source card.
 
 **In development · 0.1.163** lets you compare existing copies while excluding only `.DS_Store`, review the change before saving, and restore the previous record for rechecking. Agreement between copies cannot establish original-card completeness. Task details adapt to narrow windows, and the calendar adds month navigation.
 
@@ -1148,7 +1180,7 @@ Source code and installers are no longer distributed on GitHub. For a TestFlight
 
 ## 日本語
 
-**0.1.164 は TestFlight で内部テスト中です。** 通常バックアップでは、書き込み前に保存先、除外項目、同名ファイルの扱いを確認できます。再試行の前に対象を確認してください。読み戻しの結果と物理的に独立したコピー数を分けて表示し、初回の自動 PDF は再検証後も残します。共有用の要約文はコピー前に確認できます。詳細 PDF にはパスが含まれる場合があります。元のカードは保管してください。
+**0.1.164 は TestFlight で外部テスト中です。** 通常バックアップでは、書き込み前に保存先、除外項目、同名ファイルの扱いを確認できます。再試行の前に対象を確認してください。読み戻しの結果と物理的に独立したコピー数を分けて表示し、初回の自動 PDF は再検証後も残します。共有用の要約文はコピー前に確認できます。詳細 PDF にはパスが含まれる場合があります。元のカードは保管してください。
 
 **0.1.163 は開発検証中です。** 登録済みのコピー同士を `.DS_Store` だけ除外して比較できます。変更前に範囲を確認でき、以前の記録に戻して再確認することもできます。コピー同士が一致しても元カードの完全性は証明できません。狭い画面でのタスク詳細と年間カレンダーの操作も改善しました。
 
