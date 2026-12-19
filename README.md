@@ -5,6 +5,8 @@
 >
 > **下载试用**　请前往[作者的小红书主页](https://www.xiaohongshu.com/user/profile/5d24d2ca000000001103fe97)，私信 **sexyfeifan** 索取 **TestFlight 邀请链接**。可安装的版本和构建号以 TestFlight 实际显示为准。
 
+<p align="center"><img src="https://forgejo.iamfeifan.net:8443/repo-avatars/e36ebff2973558afa285aec19257224c3f99c8ed7a1e8e6ec5dc9c0b1e170adc" width="112" alt="Kocpy 双卡校验标志"></p>
+
 Kocpy 是为摄影师、片场数据管理员和后期工作室设计的 Mac 素材备份工具。
 
 一张卡要同时拷到两块盘，怎样确认两边都能读回来？凌晨收下来的最后一卷，该放在哪个拍摄日？录音师已经交来的两份音频，收工时还要再拷一次吗？
@@ -13,9 +15,20 @@ Kocpy 是为摄影师、片场数据管理员和后期工作室设计的 Mac 素
 
 [怎么开始](#怎么开始) · [普通备份](#普通备份) · [项目备份](#项目备份) · [关联已有备份](#关联已有备份) · [核对备份结果](#核对备份结果) · [失败与恢复](#失败与恢复) · [报告与归档](#报告与归档) · [试用与支持](#试用与支持) · [隐私政策](#kocpy-隐私政策) · [更新记录](#更新记录) · [English](#english) · [日本語](#日本語)
 
-![Kocpy 工作台正在备份 A 机素材，显示当前任务、收工检查、最近完成记录与底部实时进度](https://forgejo.iamfeifan.net:8443/sexyfeifan/Kocpy/raw/tag/v0.1.157/docs/screenshots/0.1.156-workbench-live.png)
+![Kocpy 工作台显示正在进行的备份、收工检查和最近完成的任务](https://forgejo.iamfeifan.net:8443/sexyfeifan/Kocpy/raw/commit/eaf481c6b08339df871a595e897b727341249f00/docs/screenshots/1.0.0-workbench.png)
 
-*工作台实拍，使用 0.1.156 和虚构项目《海岸线》演示。下文按 0.1.161 的设计说明操作，部分入口随版本和发行渠道不同。*
+*1.0 界面预览，画面使用演示项目，进度与速度仅用于说明。可安装的测试版本仍使用原图标。*
+
+<details>
+<summary>查看片场模式、拍摄项目与备份日历</summary>
+
+![片场模式的环形进度](https://forgejo.iamfeifan.net:8443/sexyfeifan/Kocpy/raw/commit/eaf481c6b08339df871a595e897b727341249f00/docs/screenshots/1.0.0-stage.png)
+
+![浅色外观下的拍摄项目](https://forgejo.iamfeifan.net:8443/sexyfeifan/Kocpy/raw/commit/eaf481c6b08339df871a595e897b727341249f00/docs/screenshots/1.0.0-projects.png)
+
+![按完成日期回看任务的备份日历](https://forgejo.iamfeifan.net:8443/sexyfeifan/Kocpy/raw/commit/eaf481c6b08339df871a595e897b727341249f00/docs/screenshots/1.0.0-calendar.png)
+
+</details>
 
 **试用进度**　0.1.164 已开放 TestFlight 外部测试，尚未在 Mac App Store 正式发布。下方使用指南对应 0.1.161，最新改动见[更新记录](#更新记录)。可安装的版本以 TestFlight 为准。
 
@@ -54,7 +67,7 @@ Kocpy 是为摄影师、片场数据管理员和后期工作室设计的 Mac 素
 <details>
 <summary>查看同一卷上两个目标的容量预检示例</summary>
 
-![两个目标共享同一卷，界面显示合计所需空间和重新检查入口](https://forgejo.iamfeifan.net:8443/sexyfeifan/Kocpy/raw/tag/v0.1.157/docs/screenshots/0.1.156-shared-volume-preflight.png)
+[查看 0.1.156 同卷双目标预检实拍](https://forgejo.iamfeifan.net:8443/sexyfeifan/Kocpy/raw/tag/v0.1.157/docs/screenshots/0.1.156-shared-volume-preflight.png)
 
 示例中的两个目标分别看都有剩余空间，合计后却装不下。可换到另一块备份盘，再点击「重新检查空间」。
 
@@ -216,6 +229,12 @@ Kocpy 在 Mac 上读取可见的存储卷信息以及你选择的文件和文件
 ## 更新记录
 
 以下记录包括开发和测试版本。历史功能及当时的验证结果只对应相应版本，不代表当前试用版已开放所有功能。
+
+### 1.0 · 上架准备
+
+应用图标、侧栏和菜单栏改用原创双卡标志。商店版在「设置与工具」的「关于与隐私」中增加[隐私政策](#kocpy-隐私政策)入口。图标中的勾只用于识别 Kocpy，判断备份结果时，请查看任务详情里的逐目标回读和独立副本记录。此版尚未提交 App Store 审核。
+
+[查看 0.1.156 工作台实拍 · 演示项目《海岸线》](https://forgejo.iamfeifan.net:8443/sexyfeifan/Kocpy/raw/tag/v0.1.157/docs/screenshots/0.1.156-workbench-live.png)
 
 ### 0.1.164 · TestFlight 外部测试
 
